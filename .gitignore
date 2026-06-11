@@ -1,0 +1,21 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+config.py
+
+# VS Code settings
+.vscode/
+
+# Audio test files
+*.wav
+
+# OS files
+.DS_Store
+Thumbs.db
